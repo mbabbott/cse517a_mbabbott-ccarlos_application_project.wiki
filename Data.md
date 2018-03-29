@@ -14,18 +14,18 @@ Statistics
 197 pieces are in the key of D Major
 
 	in our dataset:
-	C represents a% of notes in D major pieces
-	C# represents a% of notes in D major pieces
-	D represents a% of notes in D major pieces
-	D# represents a% of notes in D major pieces
-	E represents a% of notes in D major pieces
-	F represents a% of notes in D major pieces
-	F# represents a% of notes in D major pieces
-	G represents a% of notes in D major pieces
-	G# represents a% of notes in D major pieces
-	A represents a% of notes in D major pieces
-	A# represents a% of notes in D major pieces
-	B represents a% of notes in D major pieces
+	C represents 1.75% of notes in D major pieces
+	C# represents 9.43% of notes in D major pieces
+	D represents 17.9% of notes in D major pieces
+	D# represents 1.16% of notes in D major pieces
+	E represents 13.1% of notes in D major pieces
+	F represents 1.27% of notes in D major pieces
+	F# represents 13.7% of notes in D major pieces
+	G represents 9.77% of notes in D major pieces
+	G# represents 2.35% of notes in D major pieces
+	A represents 17.9% of notes in D major pieces
+	A# represents 1.09% of notes in D major pieces
+	B represents 10.6% of notes in D major pieces
 
 143 pieces are in the key of G Major
 
