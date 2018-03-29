@@ -11,5 +11,5 @@ README
 * Resources used:
   * SciPy
   * [http://jsbach.net/midi/](http://jsbach.net/midi/)
-  * [musescore.com](musescore.com)
+  * [musescore.com](http://musescore.com)
 * To run the code, simply run the GPwithCV python file. The function should be pointed two csv files formatted as described in the data section. Each file should contain bag-of-notes information about a body of pieces in a single key. We include our own csv files, constructed with midi2bagofratio_2.py, but anything in the same format would also funciton.
