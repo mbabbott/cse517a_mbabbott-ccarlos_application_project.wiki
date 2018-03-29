@@ -11,7 +11,7 @@ We treated the data as bag-of-words collections of musical notes. Each note in a
 Statistics
 ----------
 
-X pieces are in the key of D Major
+197 pieces are in the key of D Major
 
 	in our dataset:
 	C represents a% of notes in D major pieces
@@ -27,18 +27,18 @@ X pieces are in the key of D Major
 	A# represents a% of notes in D major pieces
 	B represents a% of notes in D major pieces
 
-X pieces are in the key of G Major
+143 pieces are in the key of G Major
 
 	in our dataset:
-	C represents a% of notes in G major pieces
-	C# represents a% of notes in G major pieces
-	D represents a% of notes in G major pieces
-	D# represents a% of notes in G major pieces
-	E represents a% of notes in G major pieces
-	F represents a% of notes in G major pieces
-	F# represents a% of notes in G major pieces
-	G represents a% of notes in G major pieces
-	G# represents a% of notes in G major pieces
-	A represents a% of notes in G major pieces
-	A# represents a% of notes in G major pieces
-	B represents a% of notes in G major pieces
+	C represents 9.52% of notes in G major pieces
+	C# represents 3.32% of notes in G major pieces
+	D represents 15.9% of notes in G major pieces
+	D# represents 2.21% of notes in G major pieces
+	E represents 11.3% of notes in G major pieces
+	F represents 1.95% of notes in G major pieces
+	F# represents 10.3% of notes in G major pieces
+	G represents 16.7% of notes in G major pieces
+	G# represents 1.49% of notes in G major pieces
+	A represents 12.9% of notes in G major pieces
+	A# represents 1.48% of notes in G major pieces
+	B represents 12.8% of notes in G major pieces
