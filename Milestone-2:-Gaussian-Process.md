@@ -5,7 +5,7 @@ README
 ------
 
 * We used python's SciPy machine learning laboratory to implement Gaussian Process Regression.
-  * We used the RBF kernel function and the Matern kernel funciton smoothing parameters.
+  * We used the RBF kernel function and the Matern kernel function smoothing parameters.
   * Our dataset was constructed using manually downloaded MIDI files as described in the data section
 * Our biggest difficulty again was ensuring that our dataset was large enough to support tenfold cross validation while still doing meaningful learning. This time, we were able to triple the size of our dataset by spending more time collecting files. We also tried to balance the dataset, ending up closer to a 50/50 split of D key and G key pieces.
 * Resources used:
